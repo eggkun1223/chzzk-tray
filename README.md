@@ -2,7 +2,7 @@
 
 [연 홍차](https://chzzk.naver.com/live/1bba9dea7f936bdcfe06962bcf0d686a) 님의 치지직 방송을 작은 창으로 바로 보고, 방송 시작 알림도 받는 윈도우 앱이에요.
 
-연 홍차 님의 허락을 받아 만든 **비공식 팬 앱**이에요. 치지직이나 네이버의 공식 앱이 아니에요.
+**비공식 팬 앱**이에요. 치지직이나 네이버의 공식 앱이 아니에요.
 
 ## 설치
 1. [최신 버전](https://github.com/eggkun1223/chzzk-tray/releases/latest)에서 `YeonHongchaTray-win-Setup.exe`를 받아 실행해요. (윈도우 10/11 64비트)
@@ -11,7 +11,7 @@
 
 새 버전은 앱이 자동으로 설치해요.
 
-**백신이 막나요?** 0.4.1 설치 파일은 VirusTotal 검사에서 67곳 중 Microsoft 한 곳이 `Wacatac.C!ml`(머신러닝 추정)로 표시했어요. 개발자는 오탐으로 보고 있어요. 막히더라도 **백신을 끄지 말고** [문제 알리기](https://github.com/eggkun1223/chzzk-tray/issues)에 탐지 이름을 남겨 주세요.
+**백신이 막나요?** 막히더라도 **백신을 끄지 말고** [문제 알리기](https://github.com/eggkun1223/chzzk-tray/issues)에 탐지 이름을 남겨 주세요.
 
 ## 쓰는 법
 - **🎸 클릭:** 방송 보기 / 숨기기
